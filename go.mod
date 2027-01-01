@@ -5,7 +5,7 @@ go 1.26.4
 require (
 	github.com/coreos/butane v0.29.0
 	github.com/coreos/vcontext v0.0.0-20231102161604-685dc7299dc5
-	github.com/hashicorp/terraform-plugin-log v0.10.0
+	github.com/hashicorp/terraform-plugin-log v0.11.0
 	github.com/hashicorp/terraform-plugin-sdk/v2 v2.41.1
 	gopkg.in/yaml.v3 v3.0.1
 )
